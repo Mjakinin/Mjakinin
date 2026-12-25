@@ -52,9 +52,9 @@
 
 <!-- Visual Tech Stack Arsenal -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,c,ts,js,kotlin,astro,linux,ros,docker,git,cmake,pytorch,tensorflow,opencv,bash,githubactions,vscode&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,c,ts,js,kotlin,astro,linux,ros,docker,git,cmake,pytorch,tensorflow,opencv,bash,githubactions,vscode&perline=9&theme=light" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,kotlin,astro,linux,ros,docker,git,cmake,pytorch,tensorflow,opencv,bash,githubactions,vscode&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Ckotlin%2Castro%2Clinux%2Cros%2Cdocker%2Cgit%2Ccmake%2Cpytorch%2Ctensorflow%2Copencv%2Cbash%2Cgithubactions%2Cvscode&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Ckotlin%2Castro%2Clinux%2Cros%2Cdocker%2Cgit%2Ccmake%2Cpytorch%2Ctensorflow%2Copencv%2Cbash%2Cgithubactions%2Cvscode&perline=9&theme=light" />
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py%2Ccpp%2Cc%2Cts%2Cjs%2Ckotlin%2Castro%2Clinux%2Cros%2Cdocker%2Cgit%2Ccmake%2Cpytorch%2Ctensorflow%2Copencv%2Cbash%2Cgithubactions%2Cvscode&perline=9&theme=dark" />
 </picture>
 
 <br/><br/>
@@ -62,7 +62,7 @@
 </div>
 
 <details>
-<summary><code>▶ 👾 $ ./run_diagnostics.sh --click-to-expand</code></summary>
+<summary><code>👾 $ ./run_diagnostics.sh --click-to-expand</code></summary>
 
 ```yaml
 system_profile:
@@ -73,7 +73,8 @@ system_profile:
     - Autonomous Systems, ROS 2, Gazebo, MuJoCo & Computer Vision
     - Fast Prototyping, Linux/Windows Systems & Modern Web (maxim.tk)
   easter_egg:
-    auto_sync: "Hero, Telemetry, 3D Skyline & Contribution Snake refresh every 12h via GitHub Actions."
+    auto_sync: "Hero, Telemetry, 3D Skyline & Snake refresh every 12h"
+    engine: "GitHub Actions + Python GraphQL SVG Renderer"
     status: "ALL SYSTEMS NOMINAL 🟢"
 ```
 
