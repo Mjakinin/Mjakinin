@@ -11,13 +11,9 @@
 
 <!-- Minimal Direct Links -->
 <p>
-  <a href="https://maxim.tk">
-    <img src="https://img.shields.io/badge/maxim.tk-161b22?style=flat-square&logo=safari&logoColor=e6edf3" alt="maxim.tk" />
-  </a>
+  <a href="https://maxim.tk"><img src="https://img.shields.io/badge/maxim.tk-161b22?style=flat-square&logo=safari&logoColor=e6edf3" alt="maxim.tk" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/maximmjakin">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/maximmjakin"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
 </p>
 
 <!-- Clean Live GitHub Telemetry -->
