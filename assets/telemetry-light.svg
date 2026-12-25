@@ -1,0 +1,79 @@
+<svg width="900" height="326" viewBox="0 0 900 326" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="478" y="206" width="402" height="12" rx="6"/>
+    </clipPath>
+    <linearGradient id="rankGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Liberation Mono", Menlo, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes visorScan { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(30px); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .cursor { animation: blink 1s step-end infinite; }
+    .visor-dot { animation: visorScan 2.6s ease-in-out infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+  </style>
+
+  <!-- LEFT PANEL: NEOFETCH TERMINAL -->
+  <rect x="0.75" y="0.75" width="440.5" height="324.5" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M 1 16.75 A 16 16 0 0 1 16.75 1 L 425.25 1 A 16 16 0 0 1 441 16.75 L 441 36 L 1 36 Z" fill="#f1f5f9"/>
+  <line x1="1" y1="36" x2="441" y2="36" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="20" cy="18.5" r="5" fill="#fb7185"/>
+  <circle cx="36" cy="18.5" r="5" fill="#fbbf24"/>
+  <circle cx="52" cy="18.5" r="5" fill="#34d399"/>
+  <text x="221" y="22.5" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#475569">maxim@tum-robotics: ~</text>
+
+  <!-- Cyber-Bot Vector Emblem -->
+  <g transform="translate(22, 62)">
+    <line x1="46" y1="0" x2="46" y2="16" stroke="#0891b2" stroke-width="2"/>
+    <circle cx="46" cy="0" r="4" fill="#0891b2" class="pulse"/>
+    <rect x="10" y="16" width="72" height="58" rx="14" fill="#f8fafc" stroke="#0891b2" stroke-width="2"/>
+    <!-- Ear mounts -->
+    <rect x="3" y="34" width="7" height="22" rx="3" fill="#7c3aed"/>
+    <rect x="82" y="34" width="7" height="22" rx="3" fill="#7c3aed"/>
+    <!-- Visor -->
+    <rect x="20" y="30" width="52" height="20" rx="7" fill="#ecfeff" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="31" cy="40" r="4.5" fill="#0891b2" class="visor-dot"/>
+    <!-- Mouth telemetry bars -->
+    <rect x="28" y="58" width="8" height="4" rx="2" fill="#0284c7"/>
+    <rect x="40" y="58" width="12" height="4" rx="2" fill="#0891b2"/>
+    <rect x="56" y="58" width="8" height="4" rx="2" fill="#7c3aed"/>
+    <!-- Chassis label -->
+    <rect x="14" y="84" width="64" height="20" rx="5" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1"/>
+    <text x="46" y="97.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="700" fill="#0891b2">ROS2 // C++</text>
+    <text x="46" y="122" text-anchor="middle" class="font-mono" font-size="9" fill="#64748b">NEOFETCH v2.6</text>
+  </g>
+
+  <text x="132" y="70" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">role</text><text x="178" y="70" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="70" class="font-mono" font-size="11.5" fill="#0f172a">M.Sc. Robotics &amp; AI @ TUM</text><text x="132" y="94" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">prev</text><text x="178" y="94" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="94" class="font-mono" font-size="11.5" fill="#0f172a">B.Sc. Comp. Eng. @ TU Berlin</text><text x="132" y="118" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">base</text><text x="178" y="118" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="118" class="font-mono" font-size="11.5" fill="#0f172a">Munich · Naumburg (Saale)</text><text x="132" y="142" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">core</text><text x="178" y="142" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="142" class="font-mono" font-size="11.5" fill="#0f172a">Python · C++ · ROS 2 · Linux</text><text x="132" y="166" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">ai/cv</text><text x="178" y="166" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="166" class="font-mono" font-size="11.5" fill="#0f172a">PyTorch · OpenCV · Gazebo</text><text x="132" y="190" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">web</text><text x="178" y="190" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="190" class="font-mono" font-size="11.5" fill="#0f172a">maxim.tk · IT &amp; Systems</text><text x="132" y="214" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">langs</text><text x="178" y="214" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="214" class="font-mono" font-size="11.5" fill="#0f172a">DE · RU · EN</text><text x="132" y="238" class="font-mono" font-size="11.5" font-weight="700" fill="#0891b2">since</text><text x="178" y="238" class="font-mono" font-size="11.5" fill="#64748b">:</text><text x="190" y="238" class="font-mono" font-size="11.5" fill="#0f172a">GitHub 3.8 yrs · 7 followers</text>
+  <rect x="132" y="260" width="18" height="10" rx="2.5" fill="#0891b2"/><rect x="156" y="260" width="18" height="10" rx="2.5" fill="#0284c7"/><rect x="180" y="260" width="18" height="10" rx="2.5" fill="#7c3aed"/><rect x="204" y="260" width="18" height="10" rx="2.5" fill="#e11d48"/><rect x="228" y="260" width="18" height="10" rx="2.5" fill="#d97706"/><rect x="252" y="260" width="18" height="10" rx="2.5" fill="#22c55e"/><rect x="276" y="260" width="18" height="10" rx="2.5" fill="#475569"/><rect x="300" y="260" width="18" height="10" rx="2.5" fill="#0f172a"/>
+
+  <!-- Bottom terminal prompt -->
+  <line x1="18" y1="286" x2="424" y2="286" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="308" class="font-mono" font-size="11" font-weight="700" fill="#0891b2">maxim@tum:~$</text>
+  <text x="112" y="308" class="font-mono" font-size="11" fill="#475569">./status --all  [OK]</text>
+  <rect x="258" y="297" width="7" height="13" rx="1.5" fill="#0891b2" class="cursor"/>
+
+  <!-- RIGHT PANEL: LIVE TELEMETRY & CODE DNA -->
+  <rect x="458.75" y="0.75" width="440.5" height="324.5" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="482" cy="27" r="4.5" fill="#0891b2" class="pulse"/>
+  <text x="494" y="31" class="font-mono" font-size="12" font-weight="700" fill="#0f172a" letter-spacing="1.1">LIVE GITHUB TELEMETRY</text>
+
+  <!-- Rank Badge -->
+  <rect x="802" y="15" width="78" height="24" rx="12" fill="url(#rankGrad)"/>
+  <text x="841" y="30.5" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#0b0f19">S-RANK</text>
+
+  <rect x="478" y="54" width="196" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="478" y="64" width="3.5" height="32" rx="1.75" fill="#0891b2"/><text x="492" y="74" class="font-mono" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.8">YEARLY CONTRIBS</text><text x="492" y="95" class="font-sans" font-size="17" font-weight="800" fill="#0f172a">899</text><rect x="684" y="54" width="196" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="684" y="64" width="3.5" height="32" rx="1.75" fill="#0284c7"/><text x="698" y="74" class="font-mono" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.8">COMMITS · PRS</text><text x="698" y="95" class="font-sans" font-size="17" font-weight="800" fill="#0f172a">876 · 9 PRs</text><rect x="478" y="116" width="196" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="478" y="126" width="3.5" height="32" rx="1.75" fill="#d97706"/><text x="492" y="136" class="font-mono" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.8">BEST / STREAK</text><text x="492" y="157" class="font-sans" font-size="17" font-weight="800" fill="#0f172a">7d · 2d now</text><rect x="684" y="116" width="196" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="684" y="126" width="3.5" height="32" rx="1.75" fill="#7c3aed"/><text x="698" y="136" class="font-mono" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.8">OWN REPOS</text><text x="698" y="157" class="font-sans" font-size="17" font-weight="800" fill="#0f172a">40 (81d active)</text>
+
+  <!-- Code DNA Section -->
+  <text x="478" y="196" class="font-mono" font-size="10.5" font-weight="700" fill="#475569" letter-spacing="1">CODE DNA · CORE ENGINEERING STACK</text>
+  <rect x="478" y="206" width="402" height="12" rx="6" fill="#e2e8f0"/>
+  <g clip-path="url(#langBarClip)">
+    <rect x="478.0" y="206" width="203.5" height="12" fill="#3572A5"/><rect x="681.5" y="206" width="63.6" height="12" fill="#3178c6"/><rect x="745.1" y="206" width="51.0" height="12" fill="#adb2cb"/><rect x="796.1" y="206" width="32.9" height="12" fill="#555555"/><rect x="829.0" y="206" width="32.5" height="12" fill="#f1e05a"/><rect x="861.5" y="206" width="18.5" height="12" fill="#b07219"/>
+  </g>
+  <circle cx="484" cy="238" r="4.5" fill="#3572A5"/><text x="496" y="242" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">Python</text><text x="672" y="242" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">45.1%</text><circle cx="690" cy="238" r="4.5" fill="#3178c6"/><text x="702" y="242" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">TypeScript</text><text x="878" y="242" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">14.1%</text><circle cx="484" cy="264" r="4.5" fill="#adb2cb"/><text x="496" y="268" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">VHDL</text><text x="672" y="268" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">11.3%</text><circle cx="690" cy="264" r="4.5" fill="#555555"/><text x="702" y="268" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">C</text><text x="878" y="268" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">7.3%</text><circle cx="484" cy="290" r="4.5" fill="#f1e05a"/><text x="496" y="294" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">JavaScript</text><text x="672" y="294" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">7.2%</text><circle cx="690" cy="290" r="4.5" fill="#b07219"/><text x="702" y="294" class="font-mono" font-size="11.5" font-weight="600" fill="#0f172a">Java</text><text x="878" y="294" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">4.1%</text>
+</svg>
