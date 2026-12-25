@@ -77,10 +77,10 @@
 
     <!-- Bottom Telemetry Chips -->
     <rect x="36" y="191" width="154" height="27" rx="7" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1"/>
-    <text x="48" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#0f172a">⚡ 899 CONTRIBS/YR</text>
+    <text x="48" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#0f172a">⚡ 900 CONTRIBS/YR</text>
 
     <rect x="200" y="191" width="112" height="27" rx="7" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1"/>
-    <text x="212" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#0f172a">📦 40 REPOS</text>
+    <text x="212" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#0f172a">📦 36 REPOS</text>
 
     <rect x="322" y="191" width="136" height="27" rx="7" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1"/>
     <text x="334" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#0f172a">🔥 PEAK 116/DAY</text>
