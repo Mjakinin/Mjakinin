@@ -1,114 +1,49 @@
-<svg width="900" height="250" viewBox="0 0 900 250" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b0f19"/>
-      <stop offset="65%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="36" y1="70" x2="480" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00f5d4"/>
-      <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a855f7"/>
-    </linearGradient>
-    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.0"/>
-    </linearGradient>
-    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="heroClip">
-      <rect width="900" height="250" rx="18"/>
-    </clipPath>
-  </defs>
-
+<svg width="900" height="178" viewBox="0 0 900 178" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
     .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .font-mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Liberation Mono", Menlo, monospace; }
-    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes blipPulse { 0%, 100% { opacity: 0.35; } 25% { opacity: 1; } 60% { opacity: 0.45; } }
-    @keyframes ringPulse { 0% { opacity: 0.85; } 100% { opacity: 0; } }
-    @keyframes scanX { 0% { transform: translateX(-140px); } 100% { transform: translateX(960px); } }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes cmd1 { 0%, 28% { opacity: 1; } 33%, 95% { opacity: 0; } 100% { opacity: 1; } }
     @keyframes cmd2 { 0%, 31% { opacity: 0; } 35%, 62% { opacity: 1; } 67%, 100% { opacity: 0; } }
     @keyframes cmd3 { 0%, 65% { opacity: 0; } 69%, 94% { opacity: 1; } 99%, 100% { opacity: 0; } }
-    .radar-sweep { transform-origin: 740px 122px; animation: spin 5.5s linear infinite; }
-    .live-dot { animation: pulseDot 1.8s ease-in-out infinite; }
-    .blip { animation: blipPulse 5.5s ease-in-out infinite; }
-    .blip-ring { animation: ringPulse 2.8s ease-out infinite; }
-    .scan-bar { animation: scanX 7.5s linear infinite; }
     .cursor { animation: blink 1s step-end infinite; }
     .cmd-a { animation: cmd1 12s ease-in-out infinite; }
     .cmd-b { animation: cmd2 12s ease-in-out infinite; opacity: 0; }
     .cmd-c { animation: cmd3 12s ease-in-out infinite; opacity: 0; }
   </style>
 
-  <g clip-path="url(#heroClip)">
-    <rect width="900" height="250" rx="18" fill="url(#heroBg)"/>
-    <line x1="30" y1="0" x2="30" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="75" y1="0" x2="75" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="120" y1="0" x2="120" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="165" y1="0" x2="165" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="210" y1="0" x2="210" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="255" y1="0" x2="255" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="300" y1="0" x2="300" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="345" y1="0" x2="345" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="390" y1="0" x2="390" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="435" y1="0" x2="435" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="480" y1="0" x2="480" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="525" y1="0" x2="525" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="570" y1="0" x2="570" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="615" y1="0" x2="615" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="660" y1="0" x2="660" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="705" y1="0" x2="705" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="750" y1="0" x2="750" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="795" y1="0" x2="795" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="840" y1="0" x2="840" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="885" y1="0" x2="885" y2="250" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="25" x2="900" y2="25" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="65" x2="900" y2="65" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="105" x2="900" y2="105" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="145" x2="900" y2="145" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="185" x2="900" y2="185" stroke="#1e293b" stroke-width="1" opacity="0.45"/><line x1="0" y1="225" x2="900" y2="225" stroke="#1e293b" stroke-width="1" opacity="0.45"/>
-    <rect class="scan-bar" x="0" y="0" width="120" height="250" fill="url(#scanGrad)"/>
+  <!-- Terminal Window -->
+  <rect x="0.75" y="0.75" width="898.5" height="176.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <path d="M 1 12.75 A 12 12 0 0 1 12.75 1 L 887.25 1 A 12 12 0 0 1 899 12.75 L 899 36 L 1 36 Z" fill="#161b22"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#30363d" stroke-width="1"/>
 
-    <!-- Corner HUD brackets -->
-    <path d="M 14 30 L 14 14 L 30 14" stroke="#00f5d4" stroke-width="2" opacity="0.8"/>
-    <path d="M 870 14 L 886 14 L 886 30" stroke="#a855f7" stroke-width="2" opacity="0.8"/>
-    <path d="M 14 220 L 14 236 L 30 236" stroke="#a855f7" stroke-width="2" opacity="0.8"/>
-    <path d="M 870 236 L 886 236 L 886 220" stroke="#00f5d4" stroke-width="2" opacity="0.8"/>
+  <!-- Window Controls & Title -->
+  <circle cx="20" cy="18.5" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="18.5" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="18.5" r="5" fill="#27c93f"/>
+  <text x="450" y="22.5" text-anchor="middle" class="font-mono" font-size="11.5" fill="#8b949e">maxim@tum: ~</text>
 
-    <!-- Live Status Pill -->
-    <rect x="36" y="28" width="388" height="24" rx="12" fill="#132232" stroke="#1e3a52" stroke-width="1"/>
-    <circle cx="51" cy="40" r="4" fill="#00f5d4" class="live-dot"/>
-    <text x="63" y="43.5" class="font-mono" font-size="10.5" font-weight="600" fill="#00f5d4" letter-spacing="0.8">ONLINE · TUM MUNICH · AUTOMATION &amp; ROBOTICS</text>
+  <!-- Line 1: whoami -->
+  <text x="26" y="68" class="font-mono" font-size="13" font-weight="700" fill="#39d353">maxim@tum</text>
+  <text x="103" y="68" class="font-mono" font-size="13" fill="#6e7681">:</text>
+  <text x="111" y="68" class="font-mono" font-size="13" font-weight="700" fill="#58a6ff">~</text>
+  <text x="120" y="68" class="font-mono" font-size="13" fill="#6e7681">$</text>
+  <text x="135" y="68" class="font-mono" font-size="13" fill="#8b949e">whoami</text>
 
-    <!-- Main Name -->
-    <text x="36" y="103" class="font-sans" font-size="45" font-weight="800" fill="url(#titleGrad)" letter-spacing="2.2">MAXIM MJAKININ</text>
-    <text x="38" y="127" class="font-mono" font-size="12" fill="#94a3b8" letter-spacing="1.1">AUTONOMOUS SYSTEMS · COMPUTER VISION · SOFTWARE &amp; IT</text>
+  <text x="26" y="96" class="font-sans" font-size="22" font-weight="700" fill="#e6edf3">Maxim Mjakinin</text>
+  <text x="214" y="96" class="font-mono" font-size="12.5" fill="#8b949e">// M.Sc. Automation &amp; Robotics @ TUM · Munich</text>
 
-    <!-- Animated Terminal Command Bar -->
-    <rect x="36" y="143" width="548" height="34" rx="8" fill="#0b0f19" stroke="#1f2937" stroke-width="1.2"/>
-    <text x="48" y="164" class="font-mono" font-size="12" font-weight="700" fill="#00f5d4">maxim@tum:~$</text>
-    <text x="145" y="164" class="font-mono cmd-a" font-size="11.8" fill="#f8fafc">ros2 launch autonomous_stack planner.launch.py</text>
-    <text x="145" y="164" class="font-mono cmd-b" font-size="11.8" fill="#f8fafc">python train_policy.py --sim mujoco --gpu 0</text>
-    <text x="145" y="164" class="font-mono cmd-c" font-size="11.8" fill="#f8fafc">./deploy_modern_web.sh --target maxim.tk</text>
-    <rect x="562" y="153" width="7" height="14" rx="1.5" fill="#00f5d4" class="cursor"/>
+  <!-- Line 2: focus -->
+  <text x="26" y="122" class="font-mono" font-size="12.5" fill="#8b949e">Autonomous Systems · ROS 2 · Computer Vision · C++ &amp; Python · Linux/IT</text>
 
-    <!-- Bottom Telemetry Chips -->
-    <rect x="36" y="191" width="154" height="27" rx="7" fill="#132232" stroke="#1e3a52" stroke-width="1"/>
-    <text x="48" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#f8fafc">⚡ 900 CONTRIBS/YR</text>
+  <!-- Line 3: live cycling prompt -->
+  <text x="26" y="152" class="font-mono" font-size="13" font-weight="700" fill="#39d353">maxim@tum</text>
+  <text x="103" y="152" class="font-mono" font-size="13" fill="#6e7681">:</text>
+  <text x="111" y="152" class="font-mono" font-size="13" font-weight="700" fill="#58a6ff">~</text>
+  <text x="120" y="152" class="font-mono" font-size="13" fill="#6e7681">$</text>
 
-    <rect x="200" y="191" width="112" height="27" rx="7" fill="#132232" stroke="#1e3a52" stroke-width="1"/>
-    <text x="212" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#f8fafc">📦 36 REPOS</text>
-
-    <rect x="322" y="191" width="136" height="27" rx="7" fill="#132232" stroke="#1e3a52" stroke-width="1"/>
-    <text x="334" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#f8fafc">🔥 PEAK 116/DAY</text>
-
-    <rect x="468" y="191" width="116" height="27" rx="7" fill="#132232" stroke="#1e3a52" stroke-width="1"/>
-    <text x="480" y="208.5" class="font-mono" font-size="11" font-weight="600" fill="#a855f7">◆ S-RANK</text>
-
-    <!-- Right LiDAR / Radar HUD -->
-    <circle cx="740" cy="122" r="92" fill="#0b0f19" fill-opacity="0.65" stroke="#1f2937" stroke-width="1.2"/>
-    <circle cx="740" cy="122" r="70" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-    <circle cx="740" cy="122" r="46" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/>
-    <circle cx="740" cy="122" r="22" fill="none" stroke="#1e293b" stroke-width="1"/>
-    <line x1="648" y1="122" x2="832" y2="122" stroke="#1e293b" stroke-width="1"/>
-    <line x1="740" y1="30" x2="740" y2="214" stroke="#1e293b" stroke-width="1"/>
-
-    <!-- Rotating Radar Beam -->
-    <g class="radar-sweep">
-      <path d="M 740 122 L 740 32 A 90 90 0 0 1 818 77 Z" fill="url(#sweepGrad)"/>
-      <line x1="740" y1="122" x2="740" y2="32" stroke="#00f5d4" stroke-width="1.8" opacity="0.9"/>
-    </g>
-
-    <circle cx="698" cy="88" r="3.2" fill="#00f5d4" class="blip" style="animation-delay:0s"/><circle cx="698" cy="88" r="8" fill="none" stroke="#00f5d4" stroke-width="1" class="blip-ring" style="animation-delay:0s"/><text x="705" y="84" fill="#94a3b8" font-size="8.5" font-family="monospace" font-weight="600">ROS2</text><circle cx="778" cy="78" r="3.2" fill="#00f5d4" class="blip" style="animation-delay:1.4s"/><circle cx="778" cy="78" r="8" fill="none" stroke="#00f5d4" stroke-width="1" class="blip-ring" style="animation-delay:1.4s"/><text x="785" y="74" fill="#94a3b8" font-size="8.5" font-family="monospace" font-weight="600">CV</text><circle cx="794" cy="138" r="3.2" fill="#00f5d4" class="blip" style="animation-delay:2.6s"/><circle cx="794" cy="138" r="8" fill="none" stroke="#00f5d4" stroke-width="1" class="blip-ring" style="animation-delay:2.6s"/><text x="801" y="134" fill="#94a3b8" font-size="8.5" font-family="monospace" font-weight="600">ML</text><circle cx="714" cy="170" r="3.2" fill="#00f5d4" class="blip" style="animation-delay:3.9s"/><circle cx="714" cy="170" r="8" fill="none" stroke="#00f5d4" stroke-width="1" class="blip-ring" style="animation-delay:3.9s"/><text x="721" y="166" fill="#94a3b8" font-size="8.5" font-family="monospace" font-weight="600">C++</text><circle cx="752" cy="106" r="3.2" fill="#00f5d4" class="blip" style="animation-delay:0.8s"/><circle cx="752" cy="106" r="8" fill="none" stroke="#00f5d4" stroke-width="1" class="blip-ring" style="animation-delay:0.8s"/><text x="759" y="102" fill="#94a3b8" font-size="8.5" font-family="monospace" font-weight="600">AMR</text>
-    <circle cx="740" cy="122" r="4.5" fill="#00f5d4"/>
-    <circle cx="740" cy="122" r="92" fill="none" stroke="#00f5d4" stroke-width="1.2" opacity="0.45"/>
-    <text x="740" y="228" text-anchor="middle" class="font-mono" font-size="9.5" fill="#64748b" letter-spacing="1.4">LIDAR.SCAN // 360° LIVE</text>
-
-    <!-- Oscilloscope trace -->
-    <path d="M 0,236.0 L 12,236.2 L 24,236.6 L 36,237.1 L 48,237.4 L 60,237.4 L 72,236.9 L 84,235.9 L 96,234.6 L 108,233.5 L 120,232.7 L 132,232.6 L 144,233.2 L 156,234.6 L 168,236.4 L 180,238.3 L 192,239.7 L 204,240.4 L 216,240.2 L 228,239.1 L 240,237.3 L 252,235.3 L 264,233.5 L 276,232.3 L 288,231.9 L 300,232.4 L 312,233.6 L 324,235.1 L 336,236.6 L 348,237.8 L 360,238.4 L 372,238.3 L 384,237.8 L 396,237.0 L 408,236.3 L 420,235.8 L 432,235.7 L 444,235.9 L 456,236.2 L 468,236.5 L 480,236.6 L 492,236.2 L 504,235.5 L 516,234.6 L 528,233.8 L 540,233.3 L 552,233.5 L 564,234.3 L 576,235.6 L 588,237.3 L 600,238.8 L 612,239.9 L 624,240.2 L 636,239.6 L 648,238.2 L 660,236.2 L 672,234.2 L 684,232.6 L 696,231.7 L 708,231.7 L 720,232.6 L 732,234.2 L 744,236.0 L 756,237.7 L 768,238.8 L 780,239.2 L 792,238.9 L 804,238.1 L 816,237.0 L 828,235.9 L 840,235.1 L 852,234.8 L 864,235.0 L 876,235.4 L 888,235.8 L 900,236.0" stroke="#00f5d4" stroke-width="1.2" fill="none" opacity="0.35"/>
-  </g>
-  <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="17.5" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="135" y="152" class="font-mono cmd-a" font-size="13" fill="#e6edf3">ros2 launch autonomous_stack planner.launch.py</text>
+  <text x="135" y="152" class="font-mono cmd-b" font-size="13" fill="#e6edf3">python train_policy.py --sim mujoco --gpu cuda</text>
+  <text x="135" y="152" class="font-mono cmd-c" font-size="13" fill="#e6edf3">ctest --test-dir build --output-on-failure -V</text>
+  <rect x="502" y="140" width="7.5" height="14.5" rx="1.5" fill="#39d353" class="cursor"/>
 </svg>
